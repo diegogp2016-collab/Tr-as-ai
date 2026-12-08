@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10131c">
+<title>TRIAD AI FREE</title>
+<style>
+:root{color-scheme:dark;--bg:#0d1119;--panel:#151c29;--panel2:#1d2636;--line:#2c394d;--txt:#f2f4fb;--muted:#a0abc0;--violet:#b3aaff;--green:#80d9b0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#29254b 0,transparent 45%),var(--bg);color:var(--txt);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+header{padding:calc(16px + env(safe-area-inset-top)) 18px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#10141eeF;backdrop-filter:blur(16px);z-index:5}
+.brand{display:flex;align-items:center;gap:10px}.mark{width:39px;height:39px;border-radius:13px;background:linear-gradient(135deg,#c1baff,#7165d8);display:grid;place-items:center;color:#151327;font-weight:900;font-size:21px}.brand strong{letter-spacing:1.6px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:1.2px}.free{font-size:10px;color:var(--green);border:1px solid #34614f;border-radius:20px;padding:5px 9px}
+main{max-width:760px;margin:auto;padding:20px 15px calc(40px + env(safe-area-inset-bottom))}.intro{text-align:center;padding:24px 8px 18px}.orb{width:58px;height:58px;margin:0 auto 13px;border-radius:20px;background:linear-gradient(145deg,#39345f,#1c2035);border:1px solid #57517e;display:grid;place-items:center;font-size:29px;color:#d7d1ff}.eyebrow{font-size:10px;letter-spacing:2px;color:var(--violet)}h1{font-size:clamp(34px,8vw,48px);line-height:1.05;letter-spacing:-1.8px;margin:8px 0}h1 span{color:var(--violet)}.sub{color:var(--muted);max-width:520px;margin:12px auto 0;font-size:14px}
+.card{background:linear-gradient(180deg,#171e2b,#141a25);border:1px solid var(--line);border-radius:17px;padding:16px;margin:13px 0;box-shadow:0 12px 35px #0002}.card h2{font-size:15px;margin:0 0 11px}.label{display:block;color:var(--muted);font-size:11px;margin:12px 0 6px}textarea,input,select{width:100%;background:#0e1420;color:var(--txt);border:1px solid #364258;border-radius:11px;padding:12px;font:inherit;outline:none}textarea{min-height:100px;resize:vertical}textarea:focus,input:focus,select:focus{border-color:var(--violet)}.row{display:flex;gap:9px;flex-wrap:wrap}.row>*{flex:1;min-width:120px}
+button,.linkbtn{border:1px solid var(--line);border-radius:11px;padding:11px 13px;background:var(--panel2);color:var(--txt);font:600 13px inherit;cursor:pointer;text-decoration:none;display:inline-flex;justify-content:center;align-items:center;gap:7px}.primary{background:var(--violet);color:#17152b;border-color:var(--violet)}.soft{background:#24213b;border-color:#514a7b;color:#e3deff}.small{padding:8px 10px;font-size:11px}.full{width:100%;margin-top:10px}.step{display:flex;gap:11px;align-items:flex-start}.num{flex:0 0 27px;height:27px;border-radius:9px;background:#302c4e;color:#d7d1ff;display:grid;place-items:center;font-weight:700}.stepbody{flex:1;min-width:0}.stepbody b{font-size:14px}.stepbody p{margin:3px 0 9px;color:var(--muted);font-size:12px}.promptbox{background:#0d131e;border:1px solid #303b50;border-radius:11px;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;max-height:230px;overflow:auto;color:#e3e8f4}.pill{display:inline-block;font-size:10px;padding:4px 8px;border-radius:20px;background:#292642;color:#d6d0ff;margin-left:5px}.muted{color:var(--muted);font-size:12px}.status{font-size:12px;color:var(--green);min-height:18px;margin-top:8px}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.tabs button{padding:10px 5px;font-size:12px}.tabs button.active{border-color:var(--violet);background:#292541;color:#e6e1ff}.hidden{display:none!important}.historyitem{padding:10px;border:1px solid var(--line);border-radius:10px;margin-top:8px;font-size:12px}.foot{text-align:center;color:#77839a;font-size:10px;padding:18px 4px}.notice{font-size:11px;color:#c7cfe0;background:#20283a;padding:11px;border-radius:10px}.check{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:var(--muted);margin-top:10px}.check input{width:auto;margin-top:3px}
+@media(min-width:650px){main{padding-top:30px}.card{padding:19px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="mark">T</div><div><strong>TRIAD AI</strong><small>PERSONAL AI WORKSPACE</small></div></div>
+ <span class="free">FREE EDITION</span>
+</header>
+<main>
+ <section class="intro">
+  <div class="orb">✳</div><div class="eyebrow">TU CENTRO DE MANDO</div>
+  <h1>Piensa. Construye.<br><span>Verifica.</span></h1>
+  <p class="sub">Coordina Grok, Claude y ChatGPT desde tu iPad. TRIAD organiza cada fase y tú controlas qué compartes.</p>
+ </section>
+
+ <section class="card">
+  <h2>① Define tu misión</h2>
+  <label class="label" for="task">¿Qué quieres investigar, aprender o construir?</label>
+  <textarea id="task" placeholder="Ejemplo: Quiero diseñar una aplicación que use IA para ayudar a pequeños negocios a responder consultas de clientes."></textarea>
+  <label class="label" for="goal">Tipo de trabajo</label>
+  <select id="goal">
+   <option value="auto">TRIAD decide el flujo recomendado</option>
+   <option value="learn">Aprender un tema técnico</option>
+   <option value="research">Investigar y contrastar información</option>
+   <option value="build">Diseñar o programar un proyecto</option>
+   <option value="business">Analizar una idea de negocio</option>
+  </select>
+  <button class="primary full" id="start">Crear plan de trabajo →</button>
+ </section>
+
+ <section class="card hidden" id="workflow">
+  <h2>② Tu flujo de trabajo <span class="pill" id="flowname">TRIAD</span></h2>
+  <div class="tabs">
+   <button class="active" data-tab="grok">1 · GROK</button>
+   <button data-tab="claude">2 · CLAUDE</button>
+   <button data-tab="gpt">3 · CHATGPT</button>
+  </div>
+  <div id="phase" style="margin-top:15px"></div>
+ </section>
+
+ <section class="card">
+  <h2>③ Tus herramientas</h2>
+  <p class="muted">Abre las versiones web gratuitas. Los límites y funciones dependen de cada proveedor y pueden cambiar.</p>
+  <div class="row">
+   <a class="linkbtn" href="https://grok.com" target="_blank" rel="noopener">↗ Grok</a>
+   <a class="linkbtn" href="https://claude.ai" target="_blank" rel="noopener">↗ Claude</a>
+   <a class="linkbtn" href="https://chatgpt.com" target="_blank" rel="noopener">↗ ChatGPT</a>
+  </div>
+ </section>
+
+ <section class="card">
+  <h2>④ Tu cuaderno de proyecto</h2>
+  <p class="muted">Guarda notas y decisiones en este dispositivo. No se sincronizan automáticamente con otros dispositivos.</p>
+  <textarea id="notes" placeholder="Anota lo aprendido, decisiones, enlaces y próximos pasos..."></textarea>
+  <button class="full" id="saveNotes">Guardar notas en este iPad</button>
+  <div class="status" id="noteStatus"></div>
+  <button class="small" id="export">Exportar mi proyecto (.txt)</button>
+ </section>
+
+ <div class="notice">Privacidad: esta página no contiene conexiones API ni envía tus datos a un servidor propio. Cuando copias una instrucción y la pegas en Grok, Claude o ChatGPT, el contenido pasa a ese proveedor según sus condiciones.</div>
+ <div class="foot">TRIAD AI FREE · V1 · Diseñado para Safari en iPad · Sin API ni pagos integrados</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let mission="", active="grok", outputs={grok:"",claude:"",gpt:""};
+const prompts={
+ grok:()=>`Actúa como investigador técnico riguroso. Analiza esta misión:\n\n${mission}\n\nEntrega:\n1. Qué problema hay que resolver y qué sabemos.\n2. Investigación y fuentes primarias verificables cuando corresponda.\n3. Opciones y tecnologías relevantes.\n4. Riesgos, incertidumbres y supuestos.\n5. Recomendación razonada y preguntas pendientes.\n\nNo inventes fuentes ni afirmes haber verificado algo que no hayas consultado. Separa hechos de hipótesis. Escribe el resultado para que otro asistente pueda continuar.`,
+ claude:()=>`Actúa como ingeniero y diseñador de soluciones. Esta es la misión:\n\n${mission}\n\nEste es el análisis previo de Grok:\n\n${outputs.grok||"[Pega aquí el resultado de Grok]"}\n\nConvierte la misión en una solución técnica concreta. Define requisitos, arquitectura, pasos de implementación, riesgos y pruebas de aceptación. Si hay código, explica cómo ejecutarlo y probarlo. No afirmes que has ejecutado pruebas si no lo has hecho. Señala cualquier dato que falte.`,
+ gpt:()=>`Actúa como profesor, arquitecto y auditor independiente. Evalúa esta misión:\n\n${mission}\n\nInvestigación de Grok:\n${outputs.grok||"[Resultado de Grok pendiente]"}\n\nPropuesta técnica de Claude:\n${outputs.claude||"[Resultado de Claude pendiente]"}\n\nEntrega una síntesis: qué está bien fundamentado, qué debe corregirse, contradicciones, riesgos, pruebas necesarias y próximos pasos. Distingue hechos de suposiciones. Enséñame también los conceptos que debo entender para poder defender las decisiones técnicas.`
+};
+function render(){
+ const title={grok:"Grok · Investigación",claude:"Claude · Diseño y construcción",gpt:"ChatGPT · Auditoría y aprendizaje"}[active];
+ const desc={grok:"Primero investiga el problema y reúne fuentes o enfoques útiles.",claude:"Pasa el informe de Grok y pide un diseño o implementación técnica.",gpt:"Entrega los dos resultados para obtener una revisión crítica y una explicación."}[active];
+ const prior=active==="grok"?"":`<label class="label">Resultado recibido de Grok</label><textarea id="grokout" placeholder="Pega aquí la respuesta completa de Grok...">${escapeHtml(outputs.grok)}</textarea>${active==="gpt"?`<label class="label">Resultado recibido de Claude</label><textarea id="claudeout" placeholder="Pega aquí la respuesta completa de Claude...">${escapeHtml(outputs.claude)}</textarea>`:""}`;
+ $("phase").innerHTML=`<div class="step"><div class="num">${{grok:1,claude:2,gpt:3}[active]}</div><div class="stepbody"><b>${title}</b><p>${desc}</p></div></div>${prior}<label class="label">Instrucción preparada por TRIAD</label><div class="promptbox" id="prompt">${escapeHtml(prompts[active]())}</div><div class="row" style="margin-top:10px"><button class="primary" id="copy">Copiar instrucción</button><button id="openai">Abrir ${active==="grok"?"Grok":active==="claude"?"Claude":"ChatGPT"}</button></div><label class="label">Pega aquí la respuesta de ${active==="grok"?"Grok":active==="claude"?"Claude":"ChatGPT"} para guardarla</label><textarea id="currentout" placeholder="Pega aquí la respuesta que recibiste...">${escapeHtml(outputs[active])}</textarea><button class="full" id="saveout">Guardar respuesta y continuar →</button><div class="status" id="phaseStatus"></div>`;
+ $("copy").onclick=async()=>{try{await navigator.clipboard.writeText(prompts[active]());$("phaseStatus").textContent="Instrucción copiada. Abre el modelo y pégala en el chat."}catch(e){$("phaseStatus").textContent="Selecciona y copia manualmente el texto de la instrucción."}};
+ $("openai").onclick=()=>window.open({grok:"https://grok.com",claude:"https://claude.ai",gpt:"https://chatgpt.com"}[active],"_blank","noopener");
+ $("saveout").onclick=()=>{
+  if(active==="claude" && $("grokout")) outputs.grok=$("grokout").value;
+  if(active==="gpt"){outputs.grok=$("grokout").value;outputs.claude=$("claudeout").value;}
+  outputs[active]=$("currentout").value;
+  persist();
+  $("phaseStatus").textContent="Respuesta guardada en este iPad.";
+  if(active==="grok")setTab("claude");else if(active==="claude")setTab("gpt");else $("phaseStatus").textContent="Ciclo terminado. Puedes revisar las tres respuestas o iniciar otra misión.";
+ };
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function setTab(tab){active=tab;document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));render();}
+document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>setTab(b.dataset.tab)));
+$("start").onclick=()=>{mission=$("task").value.trim();if(!mission){alert("Escribe primero tu misión.");return;}outputs={grok:"",claude:"",gpt:""};const g=$("goal").value;if(g==="learn")active="gpt";else active="grok";$("workflow").classList.remove("hidden");$("flowname").textContent=g==="auto"?"FLUJO AUTOMÁTICO":$("goal").selectedOptions[0].text.toUpperCase();document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===active));render();$("workflow").scrollIntoView({behavior:"smooth"});persist();};
+function persist(){localStorage.setItem("triad_free_state",JSON.stringify({mission,outputs,notes:$("notes").value,goal:$("goal").value}));}
+$("saveNotes").onclick=()=>{persist();$("noteStatus").textContent="Notas guardadas localmente.";};
+$("notes").value=localStorage.getItem("triad_free_notes")||"";
+$("saveNotes").addEventListener("click",()=>localStorage.setItem("triad_free_notes",$("notes").value));
+$("export").onclick=()=>{const text=`TRIAD AI — CUADERNO DE PROYECTO\n\nMISIÓN\n${mission}\n\nGROK\n${outputs.grok}\n\nCLAUDE\n${outputs.claude}\n\nCHATGPT\n${outputs.gpt}\n\nNOTAS\n${$("notes").value}`;const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type:"text/plain;charset=utf-8"}));a.download="mi-proyecto-triad.txt";a.click();URL.revokeObjectURL(a.href);};
+try{const s=JSON.parse(localStorage.getItem("triad_free_state")||"null");if(s){mission=s.mission||"";outputs=s.outputs||outputs;$("task").value=mission;$("goal").value=s.goal||"auto";$("notes").value=s.notes||$("notes").value;if(mission){$("workflow").classList.remove("hidden");render();}}}catch(e){}
+</script>
+</body></html>
